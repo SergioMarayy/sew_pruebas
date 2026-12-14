@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Sergio Maray" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/Icono.ico" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista asignado">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Detalles de la etapa de Mónaco a Manosque">Etapa</a>
+            <a href="meteorologia.html" title="Condiciones meteorológicas de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones generales y de la etapa">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" aria-current="page" title="Guía de uso de las opciones del menú">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona privada de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Ayuda</h2>
+        <section>
+            <h3>Inicio</h3>
+            <p>Es la página principal de LaVuelta2026. Muestra una galería de fotografías sobre ciclismo que van cambiando automáticamente cada pocos segundos y, debajo, un bloque con noticias recientes relacionadas con el ciclismo y enlaces para leerlas completas.</p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>Presenta la ficha completa de Marco Brenner: sus datos personales con fotografía, la lista de equipos en los que ha corrido, una tabla con sus resultados más destacados de la temporada 2025 y un apartado multimedia con enlace a la ficha oficial de su equipo, un vídeo y un audio sobre su historia.</p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>Muestra los datos generales del equipo TUDOR PRO CYCLING TEAM (país, director, categoría y enlace oficial) junto con la alineación completa de sus corredores ordenados por número de dorsal, indicando el nombre, dorsal, fecha de nacimiento y nacionalidad de cada ciclista.</p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>Permite consultar toda la información de la segunda etapa (Mónaco a Manosque). Al seleccionar el archivo de datos de la etapa mediante el botón superior, la página muestra su distancia, desnivel positivo, tiempo del ganador, coordenadas de salida y meta, enlaces de interés, el podio de las clasificaciones, fotografías, vídeo, audio, el perfil de altimetría y un mapa interactivo con el recorrido completo.</p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>Ofrece información general sobre Mónaco, la ciudad de salida de la segunda etapa (país, gentilicio, población y coordenadas), junto con el parte meteorológico actualizado: temperatura, sensación térmica, humedad, presión atmosférica, viento y horas de salida y puesta del sol.</p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>Reúne las clasificaciones oficiales de La Vuelta 2026 para consultar el puesto y tiempo de cada corredor (por ejemplo, buscar la posición de cualquier ciclista en la etapa). Incluye la clasificación individual de la etapa, la clasificación general acumulada y la clasificación general por equipos.</p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>Contiene un cuestionario interactivo de 10 preguntas para poner a prueba tus conocimientos sobre la segunda etapa (Mónaco a Manosque). Al rellenar las respuestas y pulsar en «Enviar respuestas», verás debajo tu puntuación total junto con la dificultad y descripción que hayas indicado.</p>
+        </section>
+
+        <section>
+            <h3>Ayuda y herramientas generales</h3>
+            <p>Esta página explica de forma sencilla qué puedes encontrar en cada sección del menú superior. Además, todas las páginas incluyen un menú desplegable en móviles y tabletas (botón ☰), un buscador en la parte superior para localizar y resaltar palabras dentro de la página actual (escribe un término y pulsa Enter o la lupa) y el enlace Admin para la gestión privada de datos.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Sergio Maray Antolín</p>
+        <address>
+            <a href="mailto:uo307232@uniovi.es">uo307232@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

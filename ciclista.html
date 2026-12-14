@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Sergio Maray" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/Icono.ico" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página principal de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información sobre el ciclista asignado">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Detalles de la etapa de Mónaco a Manosque">Etapa</a>
+            <a href="meteorologia.html" title="Condiciones meteorológicas de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones generales y de la etapa">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Guía de uso de las opciones del menú">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Acceso a la zona privada de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>>></li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    
+    <main>
+        <h2>Marco Brenner</h2>
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Marco Brenner</li>
+                <li>27 de agosto de 2002</li>
+                <li>Alemania</li>
+                <li>TUDOR PRO CYCLING TEAM</li>
+            </ul>
+            <picture>
+                <source media="(max-width: 768px)"
+                        srcset="multimedia/marcoMovil.png"
+                        width="160" 
+                        height="240" />
+                <source media="(max-width: 1024px)"
+                        srcset="multimedia/marcoTablet.png"
+                        width="300" 
+                        height="348" />
+                <img src="multimedia/marco.png" 
+                    alt="Imagen oficial del ciclista Marco Brenner en la pagina de la vuelta"
+                    width="300" 
+                    height="455" />
+            </picture>
+            
+        </section>
+        <section>
+            <h3>
+                Datos equipos
+            </h3>
+            <ol>
+                <li>TUDOR PRO CYCLING TEAM</li>
+                <li>Team DSM</li>
+                <li>Team Auto Eder Bayern</li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2025</h3>
+            
+            <table>
+                <caption>Resultados destacados de Marco Brenner en la temporada 2025</caption>
+                <thead>
+                    <tr>
+                        <th id="th-dato" scope="col">Dato</th>
+                        <th id="th-resultado" scope="col">Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="th-carreras" scope="row">Carreras</th>
+                        <td headers="th-resultado th-carreras">43</td>
+                    </tr>
+                    <tr>
+                        <th id="th-podios" scope="row">Podios</th>
+                        <td headers="th-resultado th-podios">2</td>
+                    </tr>
+                    <tr>
+                        <th id="th-top10" scope="row">Top 10</th>
+                        <td headers="th-resultado th-top10">6</td>
+                    </tr>
+                    <tr>
+                        <th id="th-victorias" scope="row">Victorias</th>
+                        <td headers="th-resultado th-victorias">1</td>
+                    </tr>
+                    <tr>
+                        <th id="th-grandes-vueltas" scope="row">Grandes Vueltas</th>
+                        <td headers="th-resultado th-grandes-vueltas">2</td>
+                    </tr>
+                    <tr>
+                        <th id="th-etapas" scope="row">Etapas</th>
+                        <td headers="th-resultado th-etapas">0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+            <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/TUD/tudor-pro-cycling-team">TUDOR PRO CYCLING TEAM</a> en la Vuelta Ciclista a España 2026.</p>
+            <video controls poster="multimedia/CorredoresEquipo.png"
+                width = "640"
+                height = "360">
+                <source src="multimedia/VideoEquipo.mp4" type="video/mp4" />
+                <source src="multimedia/VideoEquipo.webm" type="video/webm" />
+            </video>
+            <audio controls>
+                <source src="multimedia/AudioEquipo.mp3" type="audio/mpeg" />
+                <source src="multimedia/AudioEquipo.wav" type="audio/wav" />
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Sergio Maray Antolín</p>
+        <address>
+            <a href="mailto:uo307232@uniovi.es">uo307232@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>
