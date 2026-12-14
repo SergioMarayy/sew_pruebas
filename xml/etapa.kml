@@ -1,0 +1,341 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Style id="estilo_rojo">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="estilo_verde">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="estilo_azul">
+      <IconStyle>
+        <color>ffff0000</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="estilo_amarillo">
+      <IconStyle>
+        <color>ff00ffff</color>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Salida</name>
+      <description>Inicio</description>
+      <styleUrl>#estilo_rojo</styleUrl>
+      <Point>
+        <coordinates>7.4246,43.7384,10</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 1</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>7.2661,43.7031,15</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 2</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>7.1219,43.6969,172</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 3</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>7.1122,43.7229,325</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 4</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>7.1050,43.7350,650</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Col de Vence</name>
+      <description>Puerto (3ª Categ.)</description>
+      <styleUrl>#estilo_verde</styleUrl>
+      <Point>
+        <coordinates>7.1000,43.7500,962</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 5</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>7.0512,43.7967,970</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 6</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.9508,43.7386,800</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 7</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.9833,43.7167,320</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Grasse</name>
+      <description>Sprint</description>
+      <styleUrl>#estilo_azul</styleUrl>
+      <Point>
+        <coordinates>6.9239,43.6589,333</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 8</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.8994,43.6386,420</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 9</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.8488,43.6995,730</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 10</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.7639,43.7206,1050</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 11</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.7936,43.7908,1090</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 12</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.6500,43.7500,900</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 13</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.5800,43.8000,800</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Castellane</name>
+      <description>Sprint</description>
+      <styleUrl>#estilo_azul</styleUrl>
+      <Point>
+        <coordinates>6.5133,43.8464,724</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 14</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.4200,43.7850,900</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 15</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.3717,43.7756,930</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 16</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.3522,43.7711,650</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 17</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.2214,43.8453,631</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 18</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.1667,43.8167,640</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 19</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.0908,43.8228,520</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 20</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>6.0264,43.7967,450</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 21</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>5.9558,43.7717,400</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 22</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>5.8833,43.7583,320</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 23</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>5.7850,43.7742,350</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 24</name>
+      <description>Punto Anónimo</description>
+      <styleUrl>#estilo_amarillo</styleUrl>
+      <Point>
+        <coordinates>5.7900,43.8100,370</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta</name>
+      <description>Fin</description>
+      <styleUrl>#estilo_rojo</styleUrl>
+      <Point>
+        <coordinates>5.7833,43.8333,380</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Ruta de la Etapa</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>7.4246,43.7384,10
+7.2661,43.7031,15
+7.1219,43.6969,172
+7.1122,43.7229,325
+7.1050,43.7350,650
+7.1000,43.7500,962
+7.0512,43.7967,970
+6.9508,43.7386,800
+6.9833,43.7167,320
+6.9239,43.6589,333
+6.8994,43.6386,420
+6.8488,43.6995,730
+6.7639,43.7206,1050
+6.7936,43.7908,1090
+6.6500,43.7500,900
+6.5800,43.8000,800
+6.5133,43.8464,724
+6.4200,43.7850,900
+6.3717,43.7756,930
+6.3522,43.7711,650
+6.2214,43.8453,631
+6.1667,43.8167,640
+6.0908,43.8228,520
+6.0264,43.7967,450
+5.9558,43.7717,400
+5.8833,43.7583,320
+5.7850,43.7742,350
+5.7900,43.8100,370
+5.7833,43.8333,380</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>c80055ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

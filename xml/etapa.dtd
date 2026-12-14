@@ -1,0 +1,68 @@
+<!ELEMENT etapa (nombre, numero, longitud_distancia, fecha, tiempo_ganador, velocidad_media, desnivel, inicio, fin, tipo, referencias, 
+	galeria_fotografias, galeria_videos, galeria_sonidos, ruta, clasificacion_etapa, clasificacion_general, clasificacion_equipos)>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT longitud_distancia (#PCDATA)>
+<!ATTLIST longitud_distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempo_ganador (#PCDATA)>
+
+<!ELEMENT velocidad_media (#PCDATA)>
+<!ATTLIST velocidad_media unidad CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+
+<!ELEMENT inicio (#PCDATA)>
+<!ELEMENT fin (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT galeria_fotografias (fotografia+)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT galeria_videos (video+)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT galeria_sonidos (sonido+)>
+<!ELEMENT sonido (#PCDATA)>
+
+<!-- Definimos la ruta como una secuencia estricta de inicio a fin -->
+<!ELEMENT ruta (lugar_salida, (puerto_montana | sprint_intermedio | sprint_bonificado | punto_anonimo)+, lugar_meta)>
+
+<!ELEMENT lugar_salida (coordenadas)>
+<!ELEMENT lugar_meta (coordenadas)>
+
+<!ELEMENT puerto_montana (nombre_hito, coordenadas)>
+<!ATTLIST puerto_montana categoria CDATA #REQUIRED>
+
+<!ELEMENT sprint_intermedio (nombre_hito, coordenadas)>
+<!ELEMENT sprint_bonificado (nombre_hito, coordenadas)>
+<!ELEMENT punto_anonimo (coordenadas)>
+<!ELEMENT nombre_hito (#PCDATA)>
+
+<!ELEMENT coordenadas (latitud, longitud_coordenadas, altitud, distancia?)>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+<!ELEMENT longitud_coordenadas (#PCDATA)>
+<!ATTLIST longitud_coordenadas unidad CDATA #REQUIRED>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT clasificacion_etapa (primero, segundo, tercero)>
+<!ELEMENT clasificacion_general (primero, segundo, tercero)>
+<!ELEMENT clasificacion_equipos (primero, segundo, tercero)>
+
+<!ELEMENT primero (#PCDATA)>
+<!ATTLIST primero tiempo CDATA #REQUIRED>
+<!ELEMENT segundo (#PCDATA)>
+<!ATTLIST segundo diferencia CDATA #REQUIRED>
+<!ELEMENT tercero (#PCDATA)>
+<!ATTLIST tercero diferencia CDATA #REQUIRED>

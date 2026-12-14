@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 1200 600" width="640" height="320">
+  <line x1="90" y1="400.0" x2="1100" y2="400.0" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="404.0" font-family="Verdana" font-size="12">0m</text>
+  <line x1="90" y1="341.61801501251045" x2="1100" y2="341.61801501251045" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="345.61801501251045" font-family="Verdana" font-size="12">200m</text>
+  <line x1="90" y1="283.23603002502085" x2="1100" y2="283.23603002502085" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="287.23603002502085" font-family="Verdana" font-size="12">400m</text>
+  <line x1="90" y1="224.85404503753128" x2="1100" y2="224.85404503753128" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="228.85404503753128" font-family="Verdana" font-size="12">600m</text>
+  <line x1="90" y1="166.4720600500417" x2="1100" y2="166.4720600500417" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="170.4720600500417" font-family="Verdana" font-size="12">800m</text>
+  <line x1="90" y1="108.0900750625521" x2="1100" y2="108.0900750625521" stroke="lightgray" stroke-width="1" />
+  <text x="55" y="112.0900750625521" font-family="Verdana" font-size="12">1000m</text>
+  <polyline points="100,400 100.0,397.0809007506255 207.41687979539643,395.6213511259383 243.2225063938619,349.79149291075896 273.9130434782609,305.12927439532945 304.6035805626599,210.25854879065886 330.17902813299236,119.18265221017515 365.9846547314578,116.84737281067555 406.9053708439898,166.4720600500417 437.5959079283887,306.58882402001666 468.28644501278774,302.79399499582985 498.9769820971867,277.3978315262719 534.7826086956522,186.90575479566306 570.5882352941177,93.49457881567974 601.2787723785166,81.81818181818181 611.5089514066497,137.28106755629693 637.0843989769821,166.4720600500417 665.2173913043479,188.65721434528774 713.8107416879795,137.28106755629693 754.7314578005115,128.52376980817348 790.537084398977,210.25854879065886 831.4578005115089,215.8048373644704 867.2634271099745,213.17764804003335 908.1841432225065,248.2068390325271 943.9897698209719,268.64053377814844 969.5652173913044,283.23603002502085 995.1406649616368,306.58882402001666 1046.291560102302,297.83152627189327 1076.9820971867007,291.9933277731443 1100.0,289.0742285237698 1100.0,400" stroke="darkred" stroke-width="2" fill="red" />
+  <line x1="100.0" y1="397.0809007506255" x2="100.0" y2="410" stroke="black" stroke-width="1" />
+  <circle cx="100.0" cy="397.0809007506255" r="3" fill="white" />
+  <text x="95.0" y="420" font-family="Verdana" font-size="14" style="writing-mode: tb; glyph-orientation-vertical: 0;">Mónaco (Salida) / 10.0 m</text>
+  <line x1="330.17902813299236" y1="119.18265221017515" x2="330.17902813299236" y2="410" stroke="black" stroke-width="1" />
+  <circle cx="330.17902813299236" cy="119.18265221017515" r="3" fill="white" />
+  <text x="325.17902813299236" y="420" font-family="Verdana" font-size="14" style="writing-mode: tb; glyph-orientation-vertical: 0;">Col de Vence / 962.0 m</text>
+  <line x1="468.28644501278774" y1="302.79399499582985" x2="468.28644501278774" y2="410" stroke="black" stroke-width="1" />
+  <circle cx="468.28644501278774" cy="302.79399499582985" r="3" fill="white" />
+  <text x="463.28644501278774" y="420" font-family="Verdana" font-size="14" style="writing-mode: tb; glyph-orientation-vertical: 0;">Grasse / 333.0 m</text>
+  <line x1="665.2173913043479" y1="188.65721434528774" x2="665.2173913043479" y2="410" stroke="black" stroke-width="1" />
+  <circle cx="665.2173913043479" cy="188.65721434528774" r="3" fill="white" />
+  <text x="660.2173913043479" y="420" font-family="Verdana" font-size="14" style="writing-mode: tb; glyph-orientation-vertical: 0;">Castellane / 724.0 m</text>
+  <line x1="1100.0" y1="289.0742285237698" x2="1100.0" y2="410" stroke="black" stroke-width="1" />
+  <circle cx="1100.0" cy="289.0742285237698" r="3" fill="white" />
+  <text x="1095.0" y="420" font-family="Verdana" font-size="14" style="writing-mode: tb; glyph-orientation-vertical: 0;">Manosque (Meta) / 380.0 m</text>
+  <line x1="100" y1="400" x2="1100.0" y2="400" stroke="black" stroke-width="3" />
+</svg>

@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+    <nombre>Mónaco a Manosque</nombre>
+    <numero>2</numero>
+    <longitud_distancia unidad="km">195.5</longitud_distancia>
+    <fecha>2026-08-23</fecha>
+    <tiempo_ganador>PT4H47M47S</tiempo_ganador>
+    <velocidad_media unidad="km/h">40.8</velocidad_media>
+    <desnivel unidad="m">2850</desnivel>
+    <inicio>2026-08-23T12:42:00</inicio>
+    <fin>2026-08-23T17:29:47</fin>
+    <tipo>Media montaña</tipo>
+
+    <referencias>
+        <referencia>https://es.wikipedia.org/wiki/M%C3%B3naco</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Manosque</referencia>
+        <referencia>https://www.lavuelta.es/</referencia>
+    </referencias>
+
+    <galeria_fotografias>
+        <fotografia>multimedia/monaco_salida.jpg</fotografia>
+        <fotografia>multimedia/peloton_costa.jpg</fotografia>
+        <fotografia>multimedia/manosque_meta.jpg</fotografia>
+    </galeria_fotografias>
+
+    <galeria_videos>
+        <video>multimedia/resumen_etapa2.mp4</video>
+    </galeria_videos>
+
+    <galeria_sonidos>
+        <sonido>multimedia/declaraciones_brennan.mp3</sonido>
+    </galeria_sonidos>
+
+    <!-- ruta ordenada -->
+    <ruta>
+        <lugar_salida>
+            <coordenadas>
+                <latitud unidad="grados">43.7384</latitud>
+                <longitud_coordenadas unidad="grados">7.4246</longitud_coordenadas>
+                <altitud unidad="m">10</altitud>
+            </coordenadas>
+        </lugar_salida>
+		
+		<!-- Punto 1: Niza -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7031</latitud>
+                <longitud_coordenadas unidad="grados">7.2661</longitud_coordenadas>
+                <altitud unidad="m">15</altitud>
+                <distancia unidad="km">21.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 2: Saint-Paul-de-Vence -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.6969</latitud>
+                <longitud_coordenadas unidad="grados">7.1219</longitud_coordenadas>
+                <altitud unidad="m">172</altitud>
+                <distancia unidad="km">28.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 3: Vence -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7229</latitud>
+                <longitud_coordenadas unidad="grados">7.1122</longitud_coordenadas>
+                <altitud unidad="m">325</altitud>
+                <distancia unidad="km">34.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 4: Ascenso al Col de Vence -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7350</latitud>
+                <longitud_coordenadas unidad="grados">7.1050</longitud_coordenadas>
+                <altitud unidad="m">650</altitud>
+                <distancia unidad="km">40.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+        <puerto_montana categoria="3ª Categ.">
+            <nombre_hito>Col de Vence</nombre_hito>
+            <coordenadas>
+                <latitud unidad="grados">43.7500</latitud>
+                <longitud_coordenadas unidad="grados">7.1000</longitud_coordenadas>
+                <altitud unidad="m">962</altitud>
+                <distancia unidad="km">45.0</distancia>
+            </coordenadas>
+        </puerto_montana>
+
+		<!-- Punto 5: Coursegoules -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7967</latitud>
+                <longitud_coordenadas unidad="grados">7.0512</longitud_coordenadas>
+                <altitud unidad="m">970</altitud>
+                <distancia unidad="km">52.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 6: Gréolières -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7386</latitud>
+                <longitud_coordenadas unidad="grados">6.9508</longitud_coordenadas>
+                <altitud unidad="m">800</altitud>
+                <distancia unidad="km">60.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 7: Pont-du-Loup -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7167</latitud>
+                <longitud_coordenadas unidad="grados">6.9833</longitud_coordenadas>
+                <altitud unidad="m">320</altitud>
+                <distancia unidad="km">66.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+        <sprint_intermedio>
+            <nombre_hito>Grasse</nombre_hito>
+            <coordenadas>
+                <latitud unidad="grados">43.6589</latitud>
+                <longitud_coordenadas unidad="grados">6.9239</longitud_coordenadas>
+                <altitud unidad="m">333</altitud>
+                <distancia unidad="km">72.0</distancia>
+            </coordenadas>
+        </sprint_intermedio>
+
+		<!-- Punto 8: Peymeinade -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.6386</latitud>
+                <longitud_coordenadas unidad="grados">6.8994</longitud_coordenadas>
+                <altitud unidad="m">420</altitud>
+                <distancia unidad="km">78.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 9: Subida hacia Saint-Vallier-de-Thiey -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.6995</latitud>
+                <longitud_coordenadas unidad="grados">6.8488</longitud_coordenadas>
+                <altitud unidad="m">730</altitud>
+                <distancia unidad="km">85.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 10: Escragnolles -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7206</latitud>
+                <longitud_coordenadas unidad="grados">6.7639</longitud_coordenadas>
+                <altitud unidad="m">1050</altitud>
+                <distancia unidad="km">92.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 11: Séranon -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7908</latitud>
+                <longitud_coordenadas unidad="grados">6.7936</longitud_coordenadas>
+                <altitud unidad="m">1090</altitud>
+                <distancia unidad="km">98.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 12: Route de Castellane -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7500</latitud>
+                <longitud_coordenadas unidad="grados">6.6500</longitud_coordenadas>
+                <altitud unidad="m">900</altitud>
+                <distancia unidad="km">100.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 13: Descenso hacia Castellane -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.8000</latitud>
+                <longitud_coordenadas unidad="grados">6.5800</longitud_coordenadas>
+                <altitud unidad="m">800</altitud>
+                <distancia unidad="km">105.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		
+        <sprint_bonificado>
+            <nombre_hito>Castellane</nombre_hito>
+            <coordenadas>
+                <latitud unidad="grados">43.8464</latitud>
+                <longitud_coordenadas unidad="grados">6.5133</longitud_coordenadas>
+                <altitud unidad="m">724</altitud>
+                <distancia unidad="km">110.5</distancia>
+            </coordenadas>
+        </sprint_bonificado>
+
+		<!-- Punto 14: Point Sublime (Gorges du Verdon) -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7850</latitud>
+                <longitud_coordenadas unidad="grados">6.4200</longitud_coordenadas>
+                <altitud unidad="m">900</altitud>
+                <distancia unidad="km">120.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 15: La Palud-sur-Verdon -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7756</latitud>
+                <longitud_coordenadas unidad="grados">6.3717</longitud_coordenadas>
+                <altitud unidad="m">930</altitud>
+                <distancia unidad="km">128.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 16: Descenso hacia el Verdon -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7711</latitud>
+                <longitud_coordenadas unidad="grados">6.3522</longitud_coordenadas>
+                <altitud unidad="m">650</altitud>
+                <distancia unidad="km">135.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 17: Moustiers-Sainte-Marie -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.8453</latitud>
+                <longitud_coordenadas unidad="grados">6.2214</longitud_coordenadas>
+                <altitud unidad="m">631</altitud>
+                <distancia unidad="km">143.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 18: Roumoules -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.8167</latitud>
+                <longitud_coordenadas unidad="grados">6.1667</longitud_coordenadas>
+                <altitud unidad="m">640</altitud>
+                <distancia unidad="km">150.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+		
+		<!-- Punto 19: Riez -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.8228</latitud>
+                <longitud_coordenadas unidad="grados">6.0908</longitud_coordenadas>
+                <altitud unidad="m">520</altitud>
+                <distancia unidad="km">158.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 20: Allemagne-en-Provence -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7967</latitud>
+                <longitud_coordenadas unidad="grados">6.0264</longitud_coordenadas>
+                <altitud unidad="m">450</altitud>
+                <distancia unidad="km">165.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 21: Saint-Martin-de-Brômes -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7717</latitud>
+                <longitud_coordenadas unidad="grados">5.9558</longitud_coordenadas>
+                <altitud unidad="m">400</altitud>
+                <distancia unidad="km">170.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+		
+		<!-- Punto 22: Gréoux-les-Bains -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7583</latitud>
+                <longitud_coordenadas unidad="grados">5.8833</longitud_coordenadas>
+                <altitud unidad="m">320</altitud>
+                <distancia unidad="km">175.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 23: Sainte-Tulle -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.7742</latitud>
+                <longitud_coordenadas unidad="grados">5.7850</longitud_coordenadas>
+                <altitud unidad="m">350</altitud>
+                <distancia unidad="km">185.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+		<!-- Punto 24: Acceso a Manosque -->
+		
+        <punto_anonimo>
+            <coordenadas>
+                <latitud unidad="grados">43.8100</latitud>
+                <longitud_coordenadas unidad="grados">5.7900</longitud_coordenadas>
+                <altitud unidad="m">370</altitud>
+                <distancia unidad="km">191.0</distancia>
+            </coordenadas>
+        </punto_anonimo>
+
+        <lugar_meta>
+            <coordenadas>
+                <latitud unidad="grados">43.8333</latitud>
+                <longitud_coordenadas unidad="grados">5.7833</longitud_coordenadas>
+                <altitud unidad="m">380</altitud>
+            </coordenadas>
+        </lugar_meta>
+    </ruta>
+    <!--fin de ruta-->
+
+    <clasificacion_etapa>
+        <primero tiempo="4h 47' 47&quot;">Matthew Brennan (Team Visma | Lease a Bike)</primero>
+        <segundo diferencia="+0&quot;">Pau Miquel (Bahrain Victorious)</segundo>
+        <tercero diferencia="+0&quot;">Tadej Pogačar (UAE Team Emirates XRG)</tercero>
+    </clasificacion_etapa>
+
+    <clasificacion_general>
+        <primero tiempo="4h 58' 40&quot;">Tadej Pogačar (UAE Team Emirates XRG)</primero>
+        <segundo diferencia="+0:09">Wout van Aert (Team Visma | Lease a Bike)</segundo>
+        <tercero diferencia="+0:10">Matthew Brennan (Team Visma | Lease a Bike)</tercero>
+    </clasificacion_general>
+
+    <clasificacion_equipos>
+        <primero tiempo="14h 56' 40&quot;">UAE Team Emirates XRG</primero>
+        <segundo diferencia="+0:03">Team Visma | Lease a Bike</segundo>
+        <tercero diferencia="+0:23">Netcompany INEOS</tercero>
+    </clasificacion_equipos>
+</etapa>
